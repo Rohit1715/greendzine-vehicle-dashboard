@@ -1,0 +1,112 @@
+/* Dashboard Layout */
+.dashboard-layout {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(164deg, #0F123B 0%, #090D2E 59%, #020515 100%);
+  font-family: 'Mulish', sans-serif;
+  padding: 10px;
+}
+
+/* Sidebar - Exact Adobe XD Specs */
+.dashboard-sidebar {
+  width: 264px;
+  height: 1135px;
+  background: transparent linear-gradient(174deg, #060B26F0 0%, #1A1F3700 100%) 0% 0% no-repeat padding-box;
+  border-radius: 20px;
+  backdrop-filter: blur(50px);
+  -webkit-backdrop-filter: blur(50px);
+  opacity: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 20px;
+  margin-right: 20px;
+}
+
+.sidebar-header {
+  margin-bottom: 32px;
+}
+
+.sidebar-logo {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin: 0;
+  text-align: center;
+}
+
+/* Sidebar Navigation */
+.sidebar-nav {
+  margin-bottom: 32px;
+}
+
+.sidebar-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  color: #A0AEC0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin: 24px 0 16px 0;
+  text-transform: uppercase;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+  color: #FFFFFF;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nav-item.active {
+  background: linear-gradient(135deg, #0075FF 0%, #0052CC 100%);
+  box-shadow: 0 4px 12px rgba(0, 117, 255, 0.3);
+}
+
+.nav-icon {
+  margin-right: 12px;
+  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+}
+
+.nav-text {
+  flex: 1;
+}
+
+/* Sidebar Footer */
+.sidebar-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-footer p {
+  color: #A0AEC0;
+  font-size: 11px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Main Content Area */
+.dashboard-main {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
