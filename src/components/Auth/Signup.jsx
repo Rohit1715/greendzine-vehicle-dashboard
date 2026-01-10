@@ -18,12 +18,25 @@ const Signup = () => {
     setError('');
     setLoading(true);
 
+    // Validation
+    if (!name || !email || !password) {
+      setError('Please fill in all fields');
+      setLoading(false);
+      return;
+    }
+
+    if (password.length < 6) {
+      setError('Password must be at least 6 characters');
+      setLoading(false);
+      return;
+    }
+
     try {
-      const response = await signup(email, password);
+      const response = await signup(name, email, password);
       const { token, user } = response.data;
       
-      setToken(token);
-      setUser(user);
+      setToken(token, rememberMe);
+      setUser(user, rememberMe);
       
       navigate('/dashboard');
     } catch (err) {

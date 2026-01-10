@@ -17,12 +17,19 @@ const Login = () => {
     setError('');
     setLoading(true);
 
+    // Validation
+    if (!email || !password) {
+      setError('Please fill in all fields');
+      setLoading(false);
+      return;
+    }
+
     try {
       const response = await login(email, password);
       const { token, user } = response.data;
       
-      setToken(token);
-      setUser(user);
+      setToken(token, rememberMe);
+      setUser(user, rememberMe);
       
       navigate('/dashboard');
     } catch (err) {

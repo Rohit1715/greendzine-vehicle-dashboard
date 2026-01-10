@@ -19,8 +19,8 @@ api.interceptors.request.use((config) => {
 });
 
 // Auth APIs
-export const signup = (email, password) => {
-  return api.post('/auth/signup', { email, password });
+export const signup = (name, email, password) => {
+  return api.post('/auth/signup', { name, email, password });
 };
 
 export const login = (email, password) => {

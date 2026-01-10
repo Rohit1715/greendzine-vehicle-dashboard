@@ -22,10 +22,21 @@ export default async function handler(req, res) {
   }
 
   try {
-    const { email, password } = req.body;
+    const { name, email, password } = req.body;
 
-    if (!email || !password) {
-      return res.status(400).json({ message: 'Email and password are required' });
+    if (!name || !email || !password) {
+      return res.status(400).json({ message: 'Name, email and password are required' });
+    }
+
+    // Validate email format
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+      return res.status(400).json({ message: 'Invalid email format' });
+    }
+
+    // Validate password strength
+    if (password.length < 6) {
+      return res.status(400).json({ message: 'Password must be at least 6 characters' });
     }
 
     const client = await clientPromise;
@@ -33,7 +44,7 @@ export default async function handler(req, res) {
     const usersCollection = db.collection('users');
 
     // Check if user exists
-    const existingUser = await usersCollection.findOne({ email });
+    const existingUser = await usersCollection.findOne({ email: email.toLowerCase() });
     if (existingUser) {
       return res.status(400).json({ message: 'User already exists' });
     }
@@ -43,7 +54,8 @@ export default async function handler(req, res) {
 
     // Create user
     const newUser = {
-      email,
+      name,
+      email: email.toLowerCase(),
       password: hashedPassword,
       createdAt: new Date(),
     };
@@ -60,7 +72,7 @@ export default async function handler(req, res) {
     return res.status(201).json({
       message: 'User created successfully',
       token,
-      user: { id: result.insertedId, email },
+      user: { id: result.insertedId, name, email: email.toLowerCase() },
     });
   } catch (error) {
     console.error('Signup error:', error);
