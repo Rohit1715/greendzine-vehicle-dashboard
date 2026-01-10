@@ -535,15 +535,34 @@
   padding: 24px;
   flex: 1;
   min-width: 0;
-  height: 377px;
+  height: 390px;
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.moptro-info-card .card-title {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.moptro-info-card .card-subtitle {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  line-height: 1.2;
+  color: #A0AEC0;
 }
 
 .moptro-content {
   display: flex;
-  gap: 24px;
-  height: calc(100% - 60px);
-  align-items: stretch;
+  gap: 20px;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  overflow: hidden;
 }
 
 .charging-section {
@@ -551,22 +570,21 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 10px;
   flex-shrink: 0;
-  width: 40%;
-  min-width: 200px;
+  width: 180px;
 }
 
 .circular-progress {
   position: relative;
-  width: 171px;
-  height: 171px;
+  width: 155px;
+  height: 155px;
   flex-shrink: 0;
 }
 
 .circular-progress svg {
-  width: 171px;
-  height: 171px;
+  width: 155px;
+  height: 155px;
   transform: rotate(-90deg);
 }
 
@@ -597,85 +615,111 @@
 
 .progress-value {
   display: block;
-  font-size: 48px;
+  font-size: 44px;
   font-weight: 700;
   color: #FFFFFF;
   line-height: 1;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   font-family: 'Mulish', sans-serif;
 }
 
 .progress-label {
   display: block;
-  font-size: 14px;
+  font-size: 13px;
   color: #00FF88;
   font-weight: 600;
 }
 
 .charging-time {
   text-align: center;
-  margin-top: 8px;
+  margin: 4px 0 0 0;
+  padding: 0;
 }
 
 .time-value {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 700;
   color: #FFFFFF;
-  margin-bottom: 4px;
+  margin: 0 0 2px 0;
+  line-height: 1.2;
 }
 
 .time-label {
-  font-size: 12px;
+  font-size: 11px;
   color: #A0AEC0;
   font-weight: 400;
+  line-height: 1.2;
+  margin: 0;
 }
 
 .stats-section {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 11px;
   padding: 0;
-  height: 100%;
   justify-content: center;
-  min-width: 0;
+  min-width: 300px;
+  max-width: 100%;
 }
 
 .stat-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 11px;
+  width: 100%;
+  min-width: 280px;
 }
 
 .stat-card {
   background: linear-gradient(168deg, #060B28 0%, #1A1F37 100%);
-  border-radius: 20px;
-  padding: 16px;
+  border-radius: 16px;
+  padding: 10px 12px;
   display: flex;
   flex-direction: column;
-  gap: 0;
-  height: 84px;
-  justify-content: center;
+  gap: 6px;
+  height: 88px;
+  justify-content: space-between;
   position: relative;
   min-width: 0;
+  box-sizing: border-box;
+  overflow: visible;
 }
 
 /* Battery Health & Efficiency Cards */
 .stat-card.battery-health,
-.stat-card.efficiency {
-  gap: 16px;
+.stat-card.efficiency,
+.stat-card.consumption,
+.stat-card.week {
+  justify-content: space-between;
+}
+
+.stat-card.battery-health,
+.stat-card.consumption {
+  flex-direction: row;
+  align-items: center;
+}
+
+.stat-card.efficiency,
+.stat-card.week {
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .stat-card-header {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
+  justify-content: flex-start;
+  gap: 2px;
+  width: 100%;
+  flex-direction: column;
+  flex-shrink: 0;
 }
 
 .stat-icon-wrapper {
-  width: 56px;
-  height: 56px;
-  border-radius: 12px;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -702,8 +746,8 @@
 }
 
 .stat-icon-white {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
   filter: brightness(0) invert(1);
 }
 
@@ -711,22 +755,29 @@
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
+  justify-content: center;
+  min-width: 0;
 }
 
 .stat-label {
-  font-size: 10px;
+  font-size: 9px;
   color: #A0AEC0;
   font-weight: 700;
   text-transform: capitalize;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.3px;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .stat-main-value {
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   color: #FFFFFF;
-  line-height: 1;
+  line-height: 1.1;
+  white-space: nowrap;
 }
 
 .stat-chart-wrapper {
@@ -747,16 +798,11 @@
 }
 
 .mini-chart {
-  flex: 1;
-  height: 34px;
-}
-
-/* Consumption & Week Cards */
-.stat-card.consumption,
-.stat-card.week {
-  flex-direction: row;
-  align-items: center;
-  gap: 16px;
+  height: 36px;
+  min-height: 36px;
+  max-height: 36px;
+  width: 100%;
+  flex-shrink: 0;
 }
 
 .stat-details {
@@ -1030,9 +1076,7 @@
     gap: 20px;
   }
   
-  .moptro-content {
-    flex-direction: column;
-  }
+  /* Remove the flex-direction: column that was breaking the layout */
 }
 
 @media (max-width: 1280px) {

@@ -38,19 +38,19 @@ const Signup = () => {
       {/* Floating Top Navigation */}
       <div className="top-nav">
         <a href="#/dashboard" className="nav-tab">
-          <img src="/assets/images/Icon-3.svg" alt="" className="nav-icon" />
+          <img src="/assets/images/dash.svg" alt="" className="nav-icon" />
           DASHBOARD
         </a>
         <a href="#/profile" className="nav-tab">
-          <img src="/assets/images/Icon-2.svg" alt="" className="nav-icon" />
+          <img src="/assets/images/profile.svg" alt="" className="nav-icon" />
           PROFILE
         </a>
         <a href="#/signup" className="nav-tab active">
-          <img src="/assets/images/Icon-1.svg" alt="" className="nav-icon" />
+          <img src="/assets/images/signup.svg" alt="" className="nav-icon" />
           SIGN UP
         </a>
         <a href="#/login" className="nav-tab">
-          <img src="/assets/images/Icon.svg" alt="" className="nav-icon" />
+          <img src="/assets/images/signin.svg" alt="" className="nav-icon" />
           SIGN IN
         </a>
       </div>
@@ -83,7 +83,7 @@ const Signup = () => {
                   <img src="/assets/images/IONIcon-L-logo-apple.svg" alt="Apple" />
                 </button>
                 <button className="social-btn" type="button">
-                  <img src="/assets/images/Vector.svg" alt="Google" />
+                  <img src="/assets/images/google.svg" alt="Google" />
                 </button>
               </div>
             </div>

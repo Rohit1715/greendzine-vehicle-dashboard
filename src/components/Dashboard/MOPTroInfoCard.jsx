@@ -51,17 +51,17 @@ const MOPTroInfoCard = () => {
         {/* Left Section - Circular Progress */}
         <div className="charging-section">
           <div className="circular-progress">
-            <svg viewBox="0 0 171 171">
+            <svg viewBox="0 0 155 155">
               <circle 
-                cx="85.5" 
-                cy="85.5" 
-                r="79.5" 
+                cx="77.5" 
+                cy="77.5" 
+                r="71" 
                 className="progress-circle-bg"
               />
               <circle 
-                cx="85.5" 
-                cy="85.5" 
-                r="79.5" 
+                cx="77.5" 
+                cy="77.5" 
+                r="71" 
                 className="progress-circle-fill"
               />
               <defs>
@@ -87,27 +87,25 @@ const MOPTroInfoCard = () => {
           <div className="stat-row">
             {/* Battery Health Card */}
             <div className="stat-card battery-health">
-              <div className="stat-card-header" style={{height: '100%', alignItems: 'center', justifyContent: 'space-between'}}>
-                <div className="stat-top-info">
-                  <div className="stat-label">Battery Health</div>
-                  <div className="stat-main-value">76%</div>
-                </div>
-                <div className="stat-icon-wrapper blue-bg">
-                   <img src="/assets/images/Group.svg" alt="" className="stat-icon-white" /> 
-                </div>
+              <div className="stat-top-info">
+                <div className="stat-label">Battery Health</div>
+                <div className="stat-main-value">76%</div>
+              </div>
+              <div className="stat-icon-wrapper blue-bg">
+                <img src="/assets/images/Group.svg" alt="" className="stat-icon-white" /> 
               </div>
             </div>
 
             {/* Efficiency Card */}
             <div className="stat-card efficiency">
-              <div className="stat-card-header" style={{marginBottom: '4px', height: 'auto'}}>
-                <div className="stat-top-info" style={{gap: '2px'}}>
+              <div className="stat-card-header">
+                <div className="stat-top-info">
                   <div className="stat-label">Efficiency</div>
                   <div className="stat-main-value">+20%</div>
                 </div>
               </div>
-              <div className="mini-chart" style={{height: '34px', width: '100%', marginTop: 'auto'}}>
-                  <Line data={batteryChartData} options={miniChartOptions} />
+              <div className="mini-chart">
+                <Line data={batteryChartData} options={miniChartOptions} />
               </div>
             </div>
           </div>
@@ -115,27 +113,25 @@ const MOPTroInfoCard = () => {
           <div className="stat-row">
             {/* Consumption Card */}
             <div className="stat-card consumption">
-              <div className="stat-card-header" style={{width: '100%', height: '100%', alignItems: 'center', justifyContent: 'space-between', display: 'flex'}}>
-                <div className="stat-top-info">
-                  <div className="stat-label">Consumption</div>
-                  <div className="stat-main-value">163W/km</div>
-                </div>
-                <div className="stat-icon-wrapper blue-bg">
-                    <span style={{fontSize: '24px', color: 'white'}}>⚡</span>
-                </div>
+              <div className="stat-top-info">
+                <div className="stat-label">Consumption</div>
+                <div className="stat-main-value">163W/km</div>
+              </div>
+              <div className="stat-icon-wrapper blue-bg">
+                <span style={{fontSize: '20px', color: 'white'}}>⚡</span>
               </div>
             </div>
 
             {/* This Week Card */}
-            <div className="stat-card week" style={{display: 'flex', flexDirection: 'column', alignItems: 'flex-start', justifyContent: 'space-between'}}>
-               <div className="stat-card-header" style={{marginBottom: '4px', height: 'auto'}}>
-                <div className="stat-top-info" style={{gap: '2px'}}>
+            <div className="stat-card week">
+              <div className="stat-card-header">
+                <div className="stat-top-info">
                   <div className="stat-label">This Week</div>
                   <div className="stat-main-value">1.342km</div>
                 </div>
               </div>
-               <div className="mini-chart" style={{height: '34px', width: '100%', marginTop: 'auto'}}>
-                  <Line data={weekChartData} options={miniChartOptions} />
+              <div className="mini-chart">
+                <Line data={weekChartData} options={miniChartOptions} />
               </div>
             </div>
           </div>
