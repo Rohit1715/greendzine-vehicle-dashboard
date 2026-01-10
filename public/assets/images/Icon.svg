@@ -1,4 +1,16 @@
-<svg id="Icon" xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 11 11">
-  <rect id="Icon_Frame_Background_" data-name="Icon [Frame Background]" width="11" height="11" fill="none"/>
-  <path id="Vector" d="M6.273,0A2.61,2.61,0,0,1,8.938,2.556,2.614,2.614,0,0,1,6.273,5.117a2.42,2.42,0,0,1-1.025-.2,1.511,1.511,0,0,1-.374.223c-.1.021-.537-.148-.636-.127a.448.448,0,0,0-.245.236c-.043.191.236.529.208.66a.811.811,0,0,1-.518.464c-.221.026-.522-.312-.73-.107s.071.46.067.653a.452.452,0,0,1-.187.335.537.537,0,0,1-.408.2,4.015,4.015,0,0,0-.509-.064.313.313,0,0,0-.269.223c-.071.165.155.574-.049.773-.135.133-.2.219-.533.541-.112.107-.718-.453-.859-.6A.717.717,0,0,1,0,7.865a.433.433,0,0,1,.144-.322c.228-.219,2.673-3.092,3.6-4.179a2.426,2.426,0,0,1-.088-.8A2.574,2.574,0,0,1,6.273,0ZM7.361,1.576a.688.688,0,1,0,.2.486A.688.688,0,0,0,7.361,1.576Z" transform="translate(1.032 1.032)" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="26" height="26" viewBox="0 0 26 26">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.277" y1="0.084" x2="0.966" y2="0.909" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#060b28" stop-opacity="0.941"/>
+      <stop offset="1" stop-color="#0a0e23" stop-opacity="0.49"/>
+      <stop offset="1" stop-color="#0a0e23" stop-opacity="0.69"/>
+    </linearGradient>
+  </defs>
+  <g id="Icon" transform="translate(-379.5 -198)">
+    <rect id="Rectangle_42" data-name="Rectangle 42" width="26" height="26" rx="8" transform="translate(379.5 198)" fill="url(#linear-gradient)"/>
+    <g id="edit" transform="translate(386.499 205)">
+      <path id="Vector" d="M0,0H12V12H0Z" fill="none"/>
+      <path id="Vector-2" data-name="Vector" d="M.075,7.051,5.53,1.6,7.4,3.471,1.945,8.926A.235.235,0,0,1,1.77,9H.25A.248.248,0,0,1,0,8.751V7.231a.245.245,0,0,1,.075-.18Zm8.78-5.03-.915.915L6.065,1.061,6.98.146a.5.5,0,0,1,.7,0l1.17,1.17a.5.5,0,0,1,0,.7Z" transform="translate(1.5 1.499)" fill="#fff"/>
+    </g>
+  </g>
 </svg>
